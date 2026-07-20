@@ -8,7 +8,6 @@ import { trackFBEvent } from "./facebook-pixel"
 const totalSteps = 4
 
 const packageOptions = [
-  "$7,000 Package",
   "$12,500 Package",
   "$18,000 Package",
 ]
